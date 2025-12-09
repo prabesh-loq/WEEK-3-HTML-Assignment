@@ -1,0 +1,61 @@
+* {
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header, Nav, Footer */
+#header, #nav, #footer {
+    width: 100%;
+    background-color: yellow;
+    text-align: center;
+    margin: 5px 0;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* UL container */
+#container {
+    width: 100%;
+    margin: 5px 0;
+    padding: 0;
+    background-color: blueviolet;
+
+    /* FLEX HERE */
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Remove UL default spacing */
+#container {
+    list-style: none;
+}
+
+/* LI items (3 equal columns) */
+#container li {
+    flex: 1;                       /* take equal width */
+    background-color: green;
+    text-align: center;
+    min-height: 100px;
+    margin: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Responsive */
+@media screen and (max-width: 500px) {
+    body {
+        background: pink;
+    }
+
+    #container {
+        flex-direction: column;   /* stack vertically */
+    }
+
+    #container li {
+        width: 100%;
+        margin: 3px 0;
+    }
+}

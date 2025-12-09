@@ -1,0 +1,41 @@
+*{
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#header, #nav, #footer{
+    float: left;
+    width: 100%;
+    margin: 5px;
+    background-color: yellow;
+    text-align: center;
+    height: 100px;
+}
+#container{
+    float: left;
+    width: 100%;
+    padding: 0%; 
+    background-color: blueviolet;
+    margin: 5px;
+    height: 200px;
+    
+}
+li{
+    list-style: none;
+    float: left;
+    width: 33.33%;
+    background-color: green;
+    text-align: center;
+    height: 100%;
+    margin: 3px;
+}
+@media screen and (max-width:1000px){
+    body{
+        background:pink;
+    }
+    li{
+      width: 100%;
+      float: none;
+    }
+}
